@@ -1,0 +1,253 @@
+
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard | SmartVillage{% endblock %}
+
+{% block content %}
+
+<section class="admin-hero">
+    <div class="admin-hero-content">
+        <div>
+            <h1>Admin Dashboard</h1>
+            <p>Manage and monitor village applications.</p>
+        </div>
+
+        <a href="{{ url_for('admin_logout') }}" class="admin-logout">
+            Logout
+        </a>
+    </div>
+</section>
+
+<section class="admin-dashboard">
+
+    <!-- DASHBOARD STATISTICS -->
+    <div class="dashboard-stats">
+
+        <div class="stat-card">
+            <h3>Total Applications</h3>
+            <p>{{ total }}</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending</h3>
+            <p>{{ pending }}</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Approved</h3>
+            <p>{{ completed }}</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Rejected</h3>
+            <p>{{ rejected }}</p>
+        </div>
+
+    </div>
+
+    <h2>Submitted Applications</h2>
+
+    <!-- FLASH MESSAGES -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, message in messages %}
+            <div class="alert {{ category }}">
+                {{ message }}
+            </div>
+        {% endfor %}
+    {% endwith %}
+
+    <!-- SEARCH AND FILTER SECTION -->
+    <div class="application-filter">
+
+        <h3>Search & Filter Applications</h3>
+
+        <form method="GET" action="{{ url_for('admin') }}">
+
+            <div class="filter-grid">
+
+                <div class="form-group">
+                    <label for="search">Search Application</label>
+
+                    <input
+                        type="text"
+                        id="search"
+                        name="search"
+                        placeholder="Name, mobile, email or village"
+                        value="{{ search }}">
+                </div>
+
+                <div class="form-group">
+                    <label for="application_type">Application Type</label>
+
+                    <select name="application_type" id="application_type">
+
+                        <option value="">All Application Types</option>
+
+                        <option value="Government Scheme"
+                        {% if selected_type == 'Government Scheme' %}selected{% endif %}>
+                            Government Scheme
+                        </option>
+
+                        <option value="Healthcare Support"
+                        {% if selected_type == 'Healthcare Support' %}selected{% endif %}>
+                            Healthcare Support
+                        </option>
+
+                        <option value="Farmer Support"
+                        {% if selected_type == 'Farmer Support' %}selected{% endif %}>
+                            Farmer Support
+                        </option>
+
+                        <option value="Education Support"
+                        {% if selected_type == 'Education Support' %}selected{% endif %}>
+                            Education Support
+                        </option>
+
+                        <option value="Job Application"
+                        {% if selected_type == 'Job Application' %}selected{% endif %}>
+                            Job Application
+                        </option>
+
+                        <option value="Feedback"
+                        {% if selected_type == 'Feedback' %}selected{% endif %}>
+                            Feedback
+                        </option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="status">Application Status</label>
+
+                    <select name="status" id="status">
+
+                        <option value="">All Statuses</option>
+
+                        <option value="Pending"
+                        {% if selected_status == 'Pending' %}selected{% endif %}>
+                            Pending
+                        </option>
+
+                        <option value="Approved"
+                        {% if selected_status == 'Approved' %}selected{% endif %}>
+                            Approved
+                        </option>
+
+                        <option value="Rejected"
+                        {% if selected_status == 'Rejected' %}selected{% endif %}>
+                            Rejected
+                        </option>
+
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="filter-buttons">
+
+                <button type="submit" class="btn btn-primary">
+                    Search Applications
+                </button>
+
+                <a href="{{ url_for('admin') }}" class="clear-filter">
+                    Clear Filters
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- APPLICATION RESULTS -->
+    <div class="application-results">
+
+        <h3>Application Records</h3>
+
+        <p>Showing {{ applications|length }} matching application(s).</p>
+
+    </div>
+
+    {% if applications %}
+
+        {% for item in applications %}
+
+        <div class="application-record">
+
+            <h3>{{ item.name }}</h3>
+
+            <span class="status-badge {{ item.status|lower }}">
+                {{ item.status }}
+            </span>
+
+            <div class="record-details">
+
+                <p><strong>Application ID:</strong> {{ item.id }}</p>
+
+                <p><strong>Type:</strong> {{ item.application_type }}</p>
+
+                <p><strong>Mobile:</strong> {{ item.mobile }}</p>
+
+                <p><strong>Email:</strong> {{ item.email }}</p>
+
+                <p><strong>Village:</strong> {{ item.village }}</p>
+
+                <p><strong>Date:</strong> {{ item.created_at }}</p>
+
+            </div>
+
+            <div class="record-message">
+                <strong>Message:</strong>
+                <p>{{ item.message }}</p>
+            </div>
+
+            <!-- UPDATE STATUS -->
+            <form method="POST"
+                  action="{{ url_for('update_status', application_id=item.id) }}"
+                  class="status-form">
+
+                <label>Update Application Status</label>
+
+                <select name="status">
+
+                    <option value="Pending"
+                    {% if item.status == 'Pending' %}selected{% endif %}>
+                        Pending
+                    </option>
+
+                    <option value="Approved"
+                    {% if item.status == 'Approved' %}selected{% endif %}>
+                        Approved
+                    </option>
+
+                    <option value="Rejected"
+                    {% if item.status == 'Rejected' %}selected{% endif %}>
+                        Rejected
+                    </option>
+
+                </select>
+
+                <button type="submit">Update Status</button>
+
+            </form>
+
+        </div>
+
+        {% endfor %}
+
+    {% else %}
+
+        <div class="empty-records">
+            <h3>No Applications Found</h3>
+            <p>No applications match your search or filter.</p>
+
+            <a href="{{ url_for('admin') }}" class="clear-filter">
+                View All Applications
+            </a>
+        </div>
+
+    {% endif %}
+
+</section>
+
+{% endblock %}

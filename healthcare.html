@@ -1,0 +1,265 @@
+```html
+{% extends "base.html" %}
+
+{% block title %}Healthcare | SmartVillage{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+
+        <span class="eyebrow">🏥 HEALTH & WELLNESS</span>
+
+        <h1>Healthcare Services</h1>
+
+        <p>
+            Access useful healthcare information, awareness resources
+            and services for rural communities.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- HEALTHCARE SERVICES -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">HEALTHCARE</span>
+
+            <h2>
+                Better health starts with
+                <span>better information.</span>
+            </h2>
+
+            <p>
+                Explore important healthcare resources and
+                learn about healthy living and prevention.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <!-- Card 1 -->
+            <div class="service-card">
+
+                <div class="service-icon">🩺</div>
+
+                <h3>Health Checkups</h3>
+
+                <p>
+                    Learn about the importance of regular health
+                    checkups and preventive healthcare.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Get Healthcare Support →
+                </a>
+
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="service-card">
+
+                <div class="service-icon">💊</div>
+
+                <h3>Medicine Awareness</h3>
+
+                <p>
+                    Get general information about medicines,
+                    prescriptions and safe healthcare practices.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Get Healthcare Support →
+                </a>
+
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="service-card">
+
+                <div class="service-icon">🧘</div>
+
+                <h3>Healthy Lifestyle</h3>
+
+                <p>
+                    Discover simple habits related to nutrition,
+                    physical activity and overall wellness.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Get Healthcare Support →
+                </a>
+
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="service-card">
+
+                <div class="service-icon">👩‍⚕️</div>
+
+                <h3>Women & Child Health</h3>
+
+                <p>
+                    Explore health awareness resources for women,
+                    children and families.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Get Healthcare Support →
+                </a>
+
+            </div>
+
+
+            <!-- Card 5 -->
+            <div class="service-card">
+
+                <div class="service-icon">🧼</div>
+
+                <h3>Cleanliness & Hygiene</h3>
+
+                <p>
+                    Learn how sanitation, clean water and personal
+                    hygiene can support healthier communities.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Get Healthcare Support →
+                </a>
+
+            </div>
+
+
+            <!-- Card 6 -->
+            <div class="service-card">
+
+                <div class="service-icon">🚑</div>
+
+                <h3>Emergency Awareness</h3>
+
+                <p>
+                    Learn basic information about accessing
+                    emergency healthcare services.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Get Healthcare Support →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HEALTH TIPS -->
+<section class="section about-section">
+
+    <div class="container about-grid">
+
+        <div class="about-content">
+
+            <span class="eyebrow">HEALTH TIPS</span>
+
+            <h2>
+                Small healthy habits can
+                <span>make a difference.</span>
+            </h2>
+
+            <p>
+                Maintain a balanced diet, stay physically active,
+                drink safe water and follow good hygiene practices.
+            </p>
+
+            <p>
+                For health concerns or emergencies, contact a
+                qualified healthcare professional or appropriate
+                local health service.
+            </p>
+
+        </div>
+
+
+        <div class="about-box">
+
+            <div class="about-box-icon">❤️</div>
+
+            <h3>Healthy Habits</h3>
+
+            <div class="purpose-list">
+
+                <div>
+                    <span>✓</span>
+                    Eat a balanced diet
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Stay physically active
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Maintain good hygiene
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Get regular health checkups
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="impact-section">
+
+    <div class="container impact-content">
+
+        <span class="eyebrow">SMARTVILLAGE HEALTHCARE</span>
+
+        <h2>
+            Building healthier
+            communities together.
+        </h2>
+
+        <p>
+            Need assistance? Submit your request through
+            SmartVillage. For medical emergencies, contact
+            your local emergency services directly.
+        </p>
+
+        <a href="{{ url_for('apply') }}" class="btn btn-light">
+            Get Healthcare Support
+        </a>
+
+        <a href="{{ url_for('home') }}" class="btn btn-light">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}
+```

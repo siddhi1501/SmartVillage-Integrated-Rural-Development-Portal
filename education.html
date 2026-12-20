@@ -1,0 +1,286 @@
+```html
+{% extends "base.html" %}
+
+{% block title %}Education | SmartVillage{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+
+        <span class="eyebrow">📚 DIGITAL EDUCATION</span>
+
+        <h1>Education Services</h1>
+
+        <p>
+            Discover learning resources, scholarships, digital education
+            and skill-development opportunities.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- EDUCATION SERVICES -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">LEARNING & GROWTH</span>
+
+            <h2>
+                Learn today.
+                <span>Build tomorrow.</span>
+            </h2>
+
+            <p>
+                Access useful educational resources and opportunities
+                for students and learners in rural communities.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <!-- Card 1 -->
+            <div class="service-card">
+
+                <div class="service-icon">🎓</div>
+
+                <h3>Scholarships</h3>
+
+                <p>
+                    Explore scholarship opportunities and educational
+                    support programs for eligible students.
+                </p>
+
+                <a href="https://scholarships.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Scholarships →
+                </a>
+
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="service-card">
+
+                <div class="service-icon">💻</div>
+
+                <h3>Digital Learning</h3>
+
+                <p>
+                    Discover online learning resources and digital
+                    tools that support education.
+                </p>
+
+                <a href="https://www.swayam.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Start Learning →
+                </a>
+
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="service-card">
+
+                <div class="service-icon">📖</div>
+
+                <h3>Study Resources</h3>
+
+                <p>
+                    Find useful study materials, learning resources
+                    and educational information.
+                </p>
+
+                <a href="https://diksha.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Study Materials →
+                </a>
+
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="service-card">
+
+                <div class="service-icon">🧑‍💻</div>
+
+                <h3>Digital Skills</h3>
+
+                <p>
+                    Learn basic computer, internet and digital skills
+                    useful for education and careers.
+                </p>
+
+                <a href="https://www.skillindiadigital.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Develop Skills →
+                </a>
+
+            </div>
+
+
+            <!-- Card 5 -->
+            <div class="service-card">
+
+                <div class="service-icon">🗣️</div>
+
+                <h3>Communication Skills</h3>
+
+                <p>
+                    Improve communication, language and presentation
+                    skills for academic and professional growth.
+                </p>
+
+                <a href="https://www.swayam.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Courses →
+                </a>
+
+            </div>
+
+
+            <!-- Card 6 -->
+            <div class="service-card">
+
+                <div class="service-icon">🚀</div>
+
+                <h3>Career Development</h3>
+
+                <p>
+                    Explore career guidance, skill development and
+                    opportunities for future growth.
+                </p>
+
+                <a href="https://www.ncs.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Careers →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SUPPORT -->
+<section class="section about-section">
+
+    <div class="container about-grid">
+
+        <div class="about-content">
+
+            <span class="eyebrow">EDUCATION FOR ALL</span>
+
+            <h2>
+                Making learning more
+                <span>accessible.</span>
+            </h2>
+
+            <p>
+                Digital technology can help students access learning
+                materials and educational opportunities beyond their
+                local surroundings.
+            </p>
+
+            <p>
+                SmartVillage aims to make useful educational information
+                easier to discover for rural learners.
+            </p>
+
+            <a href="{{ url_for('apply') }}" class="btn btn-primary">
+                Request Education Support
+            </a>
+
+        </div>
+
+
+        <div class="about-box">
+
+            <div class="about-box-icon">💡</div>
+
+            <h3>Learning Goals</h3>
+
+            <div class="purpose-list">
+
+                <div>
+                    <span>✓</span>
+                    Develop digital skills
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Explore learning resources
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Find scholarship opportunities
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Prepare for future careers
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="impact-section">
+
+    <div class="container impact-content">
+
+        <span class="eyebrow">SMARTVILLAGE EDUCATION</span>
+
+        <h2>
+            Knowledge creates
+            new possibilities.
+        </h2>
+
+        <p>
+            Explore our other services for agriculture, healthcare,
+            employment and government schemes.
+        </p>
+
+        <a href="{{ url_for('apply') }}" class="btn btn-light">
+            Request Education Support
+        </a>
+
+        <a href="{{ url_for('home') }}" class="btn btn-light">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}
+```

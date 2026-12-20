@@ -1,0 +1,285 @@
+```html
+{% extends "base.html" %}
+
+{% block title %}Agriculture | SmartVillage{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+
+        <span class="eyebrow">🌾 SMART AGRICULTURE</span>
+
+        <h1>Agriculture Services</h1>
+
+        <p>
+            Discover useful farming information, modern agricultural
+            practices and resources for rural communities.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- AGRICULTURE SERVICES -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">FOR FARMERS</span>
+
+            <h2>
+                Growing better with
+                <span>better information.</span>
+            </h2>
+
+            <p>
+                Explore resources that can help farmers learn about
+                modern farming, crops, water and market opportunities.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <!-- Card 1 -->
+            <div class="service-card">
+
+                <div class="service-icon">🌱</div>
+
+                <h3>Crop Information</h3>
+
+                <p>
+                    Learn about different crops, seasonal farming
+                    practices and basic crop management.
+                </p>
+
+                <a href="https://agriwelfare.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Resources →
+                </a>
+
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="service-card">
+
+                <div class="service-icon">💧</div>
+
+                <h3>Water Management</h3>
+
+                <p>
+                    Explore efficient irrigation methods and
+                    responsible water management practices.
+                </p>
+
+                <a href="https://pmksy.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Resources →
+                </a>
+
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="service-card">
+
+                <div class="service-icon">🌦️</div>
+
+                <h3>Weather Awareness</h3>
+
+                <p>
+                    Understand how weather conditions can affect
+                    farming activities and crop planning.
+                </p>
+
+                <a href="https://mausam.imd.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Check Weather →
+                </a>
+
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="service-card">
+
+                <div class="service-icon">🚜</div>
+
+                <h3>Modern Farming</h3>
+
+                <p>
+                    Learn about technology, improved techniques
+                    and modern approaches to agriculture.
+                </p>
+
+                <a href="https://icar.org.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Resources →
+                </a>
+
+            </div>
+
+
+            <!-- Card 5 -->
+            <div class="service-card">
+
+                <div class="service-icon">🐄</div>
+
+                <h3>Animal Husbandry</h3>
+
+                <p>
+                    Explore basic information about livestock care,
+                    nutrition and animal health.
+                </p>
+
+                <a href="https://dahd.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Resources →
+                </a>
+
+            </div>
+
+
+            <!-- Card 6 -->
+            <div class="service-card">
+
+                <div class="service-icon">📈</div>
+
+                <h3>Market Opportunities</h3>
+
+                <p>
+                    Learn about agricultural markets, selling
+                    opportunities and value-added activities.
+                </p>
+
+                <a href="https://agmarknet.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Markets →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FARMER SUPPORT -->
+<section class="section about-section">
+
+    <div class="container about-grid">
+
+        <div class="about-content">
+
+            <span class="eyebrow">FARMER SUPPORT</span>
+
+            <h2>
+                Helping farmers make
+                <span>informed decisions.</span>
+            </h2>
+
+            <p>
+                Agriculture depends on many factors including soil,
+                water, weather, crops and markets.
+            </p>
+
+            <p>
+                SmartVillage brings useful information together so
+                farmers can explore resources more easily.
+            </p>
+
+            <a href="{{ url_for('apply') }}" class="btn btn-primary">
+                Request Farmer Support
+            </a>
+
+        </div>
+
+
+        <div class="about-box">
+
+            <div class="about-box-icon">🌾</div>
+
+            <h3>Smart Farming</h3>
+
+            <div class="purpose-list">
+
+                <div>
+                    <span>✓</span>
+                    Plan crops according to seasons
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Use water efficiently
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Learn modern farming techniques
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Stay aware of market opportunities
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="impact-section">
+
+    <div class="container impact-content">
+
+        <span class="eyebrow">SMARTVILLAGE AGRICULTURE</span>
+
+        <h2>
+            Supporting farmers,
+            strengthening villages.
+        </h2>
+
+        <p>
+            Explore our other services for healthcare, education,
+            employment and government schemes.
+        </p>
+
+        <a href="{{ url_for('apply') }}" class="btn btn-light">
+            Request Support
+        </a>
+
+        <a href="{{ url_for('home') }}" class="btn btn-light">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}
+```

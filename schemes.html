@@ -1,0 +1,263 @@
+```html
+{% extends "base.html" %}
+
+{% block title %}Government Schemes | SmartVillage{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+
+        <span class="eyebrow">🏛️ GOVERNMENT SUPPORT</span>
+
+        <h1>Government Schemes</h1>
+
+        <p>
+            Discover government schemes and support programs
+            designed to improve opportunities for rural communities.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- SCHEMES SECTION -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">EXPLORE SCHEMES</span>
+
+            <h2>
+                Support and opportunities
+                <span>for rural communities.</span>
+            </h2>
+
+            <p>
+                Explore different categories of government support
+                and learn how they can help individuals and families.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <!-- Scheme 1 -->
+            <div class="service-card">
+
+                <div class="service-icon">🌾</div>
+
+                <h3>Farmer Support</h3>
+
+                <p>
+                    Information about agricultural assistance,
+                    farming support and farmer welfare programs.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Apply Now →
+                </a>
+
+            </div>
+
+
+            <!-- Scheme 2 -->
+            <div class="service-card">
+
+                <div class="service-icon">🏠</div>
+
+                <h3>Housing Support</h3>
+
+                <p>
+                    Explore housing-related assistance and
+                    programs supporting eligible rural families.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Apply Now →
+                </a>
+
+            </div>
+
+
+            <!-- Scheme 3 -->
+            <div class="service-card">
+
+                <div class="service-icon">🎓</div>
+
+                <h3>Education Support</h3>
+
+                <p>
+                    Find information about scholarships,
+                    educational assistance and student support.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Apply Now →
+                </a>
+
+            </div>
+
+
+            <!-- Scheme 4 -->
+            <div class="service-card">
+
+                <div class="service-icon">💼</div>
+
+                <h3>Employment Support</h3>
+
+                <p>
+                    Discover skill development and employment
+                    related government programs.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Apply Now →
+                </a>
+
+            </div>
+
+
+            <!-- Scheme 5 -->
+            <div class="service-card">
+
+                <div class="service-icon">👩‍🌾</div>
+
+                <h3>Women & Family Support</h3>
+
+                <p>
+                    Information about programs supporting women,
+                    children and families.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Apply Now →
+                </a>
+
+            </div>
+
+
+            <!-- Scheme 6 -->
+            <div class="service-card">
+
+                <div class="service-icon">🏦</div>
+
+                <h3>Financial Support</h3>
+
+                <p>
+                    Learn about financial inclusion,
+                    banking access and support programs.
+                </p>
+
+                <a href="{{ url_for('apply') }}" class="card-link">
+                    Apply Now →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INFORMATION SECTION -->
+<section class="section about-section">
+
+    <div class="container about-grid">
+
+        <div class="about-content">
+
+            <span class="eyebrow">IMPORTANT</span>
+
+            <h2>
+                Stay informed about
+                <span>available support.</span>
+            </h2>
+
+            <p>
+                Government programs can have different eligibility
+                requirements, documents and application procedures.
+            </p>
+
+            <p>
+                Always check the official government source for the
+                latest eligibility rules and application information.
+            </p>
+
+        </div>
+
+
+        <div class="about-box">
+
+            <div class="about-box-icon">📋</div>
+
+            <h3>Before Applying</h3>
+
+            <div class="purpose-list">
+
+                <div>
+                    <span>✓</span>
+                    Check eligibility
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Keep required documents ready
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Check the official information
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Follow the application process
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+<section class="impact-section">
+
+    <div class="container impact-content">
+
+        <span class="eyebrow">SMARTVILLAGE</span>
+
+        <h2>
+            Information can create
+            new opportunities.
+        </h2>
+
+        <p>
+            Explore other SmartVillage services for healthcare,
+            agriculture, education and employment.
+        </p>
+
+        <a href="{{ url_for('apply') }}" class="btn btn-light">
+            Submit Application
+        </a>
+
+        <a href="{{ url_for('home') }}" class="btn btn-light">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}
+```

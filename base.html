@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}SmartVillage{% endblock %}</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+
+        <a href="{{ url_for('home') }}" class="logo">
+            <span>🌱</span>
+            <span><strong>Smart</strong>Village</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">
+            ☰
+        </button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="{{ url_for('home') }}" class="{% if active == 'home' %}active{% endif %}">Home</a>
+            <a href="{{ url_for('schemes') }}" class="{% if active == 'schemes' %}active{% endif %}">Schemes</a>
+            <a href="{{ url_for('healthcare') }}" class="{% if active == 'healthcare' %}active{% endif %}">Healthcare</a>
+            <a href="{{ url_for('agriculture') }}" class="{% if active == 'agriculture' %}active{% endif %}">Agriculture</a>
+            <a href="{{ url_for('education') }}" class="{% if active == 'education' %}active{% endif %}">Education</a>
+            <a href="{{ url_for('jobs') }}" class="{% if active == 'jobs' %}active{% endif %}">Jobs</a>
+            <a href="{{ url_for('apply') }}" class="{% if active == 'apply' %}active{% endif %}">Apply Now</a>
+            <a href="{{ url_for('admin_login') }}">Admin</a>
+        </nav>
+
+        <a href="{{ url_for('apply') }}" class="btn btn-primary">
+            Get Support ↗
+        </a>
+
+    </div>
+</header>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div>
+            <h3>🌱 SmartVillage</h3>
+            <p>
+                Connecting rural communities with opportunities,
+                information and essential services.
+            </p>
+        </div>
+
+        <div>
+            <h3>Explore</h3>
+            <ul class="footer-links">
+                <li><a href="{{ url_for('schemes') }}">Government Schemes</a></li>
+                <li><a href="{{ url_for('healthcare') }}">Healthcare</a></li>
+                <li><a href="{{ url_for('agriculture') }}">Agriculture</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Community</h3>
+            <ul class="footer-links">
+                <li><a href="{{ url_for('education') }}">Education</a></li>
+                <li><a href="{{ url_for('jobs') }}">Employment</a></li>
+                <li><a href="{{ url_for('apply') }}">Submit Application</a></li>
+                <li><a href="{{ url_for('home') }}">About SmartVillage</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 SmartVillage. Built for stronger rural communities.
+    </div>
+
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

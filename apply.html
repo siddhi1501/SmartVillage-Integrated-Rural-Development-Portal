@@ -1,0 +1,124 @@
+
+{% extends "base.html" %}
+
+{% block title %}Apply Now | SmartVillage{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">SMARTVILLAGE SERVICES</span>
+        <h1>Submit Your Application</h1>
+        <p>Apply for support, employment opportunities or share your feedback.</p>
+    </div>
+</section>
+
+<section class="section application-section">
+    <div class="container">
+
+        <div class="application-card">
+
+            <div class="application-heading">
+                <span class="application-icon">📝</span>
+                <h2>Application Form</h2>
+                <p>Please complete all the details below.</p>
+            </div>
+
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">
+                        {{ message }}
+                    </div>
+                {% endfor %}
+            {% endwith %}
+
+            <form method="POST" action="{{ url_for('apply') }}">
+
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        maxlength="100"
+                        required>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number *</label>
+                        <input
+                            type="tel"
+                            id="mobile"
+                            name="mobile"
+                            placeholder="10 digit mobile number"
+                            pattern="[0-9]{10}"
+                            maxlength="10"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="village">Village / City *</label>
+                    <input
+                        type="text"
+                        id="village"
+                        name="village"
+                        placeholder="Enter your village or city"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="application_type">Application Type *</label>
+                    <select
+                        id="application_type"
+                        name="application_type"
+                        required>
+
+                        <option value="">Select application type</option>
+                        <option value="Government Scheme">Government Scheme</option>
+                        <option value="Job Application">Job Application</option>
+                        <option value="Feedback">Feedback</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Application Details *</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Explain your application or request..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-btn">
+                    Submit Application →
+                </button>
+
+                <p class="form-note">
+                    🔒 Your information will be used to process your application.
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

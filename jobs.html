@@ -1,0 +1,286 @@
+```html
+{% extends "base.html" %}
+
+{% block title %}Jobs & Employment | SmartVillage{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container">
+
+        <span class="eyebrow">💼 JOBS & EMPLOYMENT</span>
+
+        <h1>Employment Opportunities</h1>
+
+        <p>
+            Discover career resources, skill-development programs
+            and employment opportunities for rural communities.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- JOB SERVICES -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">CAREER & SKILLS</span>
+
+            <h2>
+                Build skills.
+                <span>Discover opportunities.</span>
+            </h2>
+
+            <p>
+                Explore resources that can help students, job seekers
+                and workers develop skills for their future.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <!-- Card 1 -->
+            <div class="service-card">
+
+                <div class="service-icon">💼</div>
+
+                <h3>Job Opportunities</h3>
+
+                <p>
+                    Explore information about employment opportunities
+                    and career options.
+                </p>
+
+                <a href="https://www.ncs.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Jobs →
+                </a>
+
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="service-card">
+
+                <div class="service-icon">🛠️</div>
+
+                <h3>Skill Development</h3>
+
+                <p>
+                    Learn about skill-development programs that can
+                    improve employment readiness.
+                </p>
+
+                <a href="https://www.skillindiadigital.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Develop Skills →
+                </a>
+
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="service-card">
+
+                <div class="service-icon">💻</div>
+
+                <h3>Digital Skills</h3>
+
+                <p>
+                    Build basic computer, internet and digital skills
+                    useful in today's workplace.
+                </p>
+
+                <a href="https://www.swayam.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Learn Digital Skills →
+                </a>
+
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="service-card">
+
+                <div class="service-icon">📝</div>
+
+                <h3>Resume Building</h3>
+
+                <p>
+                    Learn how to prepare a simple resume and present
+                    your skills and education clearly.
+                </p>
+
+                <a href="https://www.ncs.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Career Resources →
+                </a>
+
+            </div>
+
+
+            <!-- Card 5 -->
+            <div class="service-card">
+
+                <div class="service-icon">🎤</div>
+
+                <h3>Interview Preparation</h3>
+
+                <p>
+                    Develop communication skills and prepare for
+                    common interview situations.
+                </p>
+
+                <a href="https://www.ncs.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Career Guidance →
+                </a>
+
+            </div>
+
+
+            <!-- Card 6 -->
+            <div class="service-card">
+
+                <div class="service-icon">🚀</div>
+
+                <h3>Entrepreneurship</h3>
+
+                <p>
+                    Explore basic information about starting a small
+                    business and developing entrepreneurial skills.
+                </p>
+
+                <a href="https://www.startupindia.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="card-link">
+                    Explore Business Resources →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CAREER SUPPORT -->
+<section class="section about-section">
+
+    <div class="container about-grid">
+
+        <div class="about-content">
+
+            <span class="eyebrow">CAREER SUPPORT</span>
+
+            <h2>
+                Prepare today for
+                <span>tomorrow's opportunities.</span>
+            </h2>
+
+            <p>
+                Developing practical skills, communication abilities
+                and digital knowledge can help learners prepare for
+                different career paths.
+            </p>
+
+            <p>
+                SmartVillage brings career-related information together
+                in one easy-to-access platform.
+            </p>
+
+            <a href="{{ url_for('apply') }}" class="btn btn-primary">
+                Apply for a Job
+            </a>
+
+        </div>
+
+
+        <div class="about-box">
+
+            <div class="about-box-icon">🎯</div>
+
+            <h3>Career Checklist</h3>
+
+            <div class="purpose-list">
+
+                <div>
+                    <span>✓</span>
+                    Identify your skills
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Build a good resume
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Improve communication
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Keep learning new skills
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="impact-section">
+
+    <div class="container impact-content">
+
+        <span class="eyebrow">SMARTVILLAGE EMPLOYMENT</span>
+
+        <h2>
+            Skills can open
+            new opportunities.
+        </h2>
+
+        <p>
+            Explore our other services for education, agriculture,
+            healthcare and government schemes.
+        </p>
+
+        <a href="{{ url_for('apply') }}" class="btn btn-light">
+            Submit Job Application
+        </a>
+
+        <a href="{{ url_for('home') }}" class="btn btn-light">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}
+```

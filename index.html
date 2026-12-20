@@ -1,0 +1,470 @@
+{% extends "base.html" %}
+
+{% block title %}SmartVillage | Home{% endblock %}
+
+{% block content %}
+
+<!-- =========================
+     HERO SECTION
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">🌱 Digital Village Initiative</span>
+
+        <h1>
+            Empowering villages.<br>
+            <span>Connecting futures.</span>
+        </h1>
+
+        <p>
+            SmartVillage brings essential information, digital services,
+            education, healthcare, agriculture and employment opportunities
+            closer to rural communities.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="{{ url_for('schemes') }}" class="btn btn-primary">
+                Explore Services →
+            </a>
+
+            <a href="#about" class="btn btn-secondary">
+                Learn More
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- Village Illustration -->
+
+    <div class="hero-visual">
+
+        <div class="sun"></div>
+
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+
+        <div class="hill hill-one"></div>
+        <div class="hill hill-two"></div>
+
+        <div class="house house-one">
+            <div class="roof"></div>
+            <div class="house-body"></div>
+            <div class="door"></div>
+            <div class="window"></div>
+        </div>
+
+        <div class="house house-two">
+            <div class="roof"></div>
+            <div class="house-body"></div>
+            <div class="door"></div>
+            <div class="window"></div>
+        </div>
+
+        <div class="tree tree-one">
+            <div class="tree-top"></div>
+            <div class="tree-trunk"></div>
+        </div>
+
+        <div class="tree tree-two">
+            <div class="tree-top"></div>
+            <div class="tree-trunk"></div>
+        </div>
+
+        <div class="field"></div>
+
+        <div class="floating-card card-one">
+            🌾
+            <strong>Smart Farming</strong>
+            <small>Better farming information</small>
+        </div>
+
+        <div class="floating-card card-two">
+            ❤️
+            <strong>Healthcare</strong>
+            <small>Health awareness</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     STATS SECTION
+========================= -->
+
+<section class="stats-section">
+
+    <div class="stat-box">
+        <h2>6+</h2>
+        <p>Village Services</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>100%</h2>
+        <p>Digital Access</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>24/7</h2>
+        <p>Information Access</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>1</h2>
+        <p>Connected Community</p>
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SERVICES SECTION
+========================= -->
+
+<section class="section services-section" id="services">
+
+    <div class="section-heading">
+
+        <span class="section-tag">OUR SERVICES</span>
+
+        <h2>
+            Everything your village<br>
+            <span>needs in one place.</span>
+        </h2>
+
+        <p>
+            Explore useful information and opportunities designed
+            to support village communities.
+        </p>
+
+    </div>
+
+
+    <!-- SEARCH BAR -->
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="serviceSearch"
+            placeholder="🔍 Search SmartVillage services..."
+            autocomplete="off"
+        >
+
+    </div>
+
+
+    <!-- SERVICE CARDS -->
+
+    <div class="service-grid">
+
+        <!-- Government Schemes -->
+
+        <a href="{{ url_for('schemes') }}" class="service-card">
+
+            <div class="service-icon">
+                🏛️
+            </div>
+
+            <h3>Government Schemes</h3>
+
+            <p>
+                Discover useful government schemes,
+                financial support and public services.
+            </p>
+
+            <span class="service-link">
+                Explore Schemes →
+            </span>
+
+        </a>
+
+
+        <!-- Healthcare -->
+
+        <a href="{{ url_for('healthcare') }}" class="service-card">
+
+            <div class="service-icon">
+                ❤️
+            </div>
+
+            <h3>Healthcare</h3>
+
+            <p>
+                Learn about health awareness,
+                hygiene, nutrition and wellness.
+            </p>
+
+            <span class="service-link">
+                Explore Healthcare →
+            </span>
+
+        </a>
+
+
+        <!-- Agriculture -->
+
+        <a href="{{ url_for('agriculture') }}" class="service-card">
+
+            <div class="service-icon">
+                🌾
+            </div>
+
+            <h3>Agriculture</h3>
+
+            <p>
+                Get information about modern farming,
+                crops, water and agriculture opportunities.
+            </p>
+
+            <span class="service-link">
+                Explore Agriculture →
+            </span>
+
+        </a>
+
+
+        <!-- Education -->
+
+        <a href="{{ url_for('education') }}" class="service-card">
+
+            <div class="service-icon">
+                📚
+            </div>
+
+            <h3>Education</h3>
+
+            <p>
+                Find learning resources, scholarships,
+                digital skills and career guidance.
+            </p>
+
+            <span class="service-link">
+                Explore Education →
+            </span>
+
+        </a>
+
+
+        <!-- Jobs -->
+
+        <a href="{{ url_for('jobs') }}" class="service-card">
+
+            <div class="service-icon">
+                💼
+            </div>
+
+            <h3>Jobs & Employment</h3>
+
+            <p>
+                Explore job opportunities, skill development
+                and career preparation resources.
+            </p>
+
+            <span class="service-link">
+                Explore Jobs →
+            </span>
+
+        </a>
+
+
+        <!-- Community -->
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                🤝
+            </div>
+
+            <h3>Community Support</h3>
+
+            <p>
+                Connect people with useful information,
+                community activities and local opportunities.
+            </p>
+
+            <span class="service-link">
+                Learn More →
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT SECTION
+========================= -->
+
+<section class="section about-section" id="about">
+
+    <div class="about-content">
+
+        <span class="section-tag">
+            ABOUT SMARTVILLAGE
+        </span>
+
+        <h2>
+            Building a smarter,
+            <span>stronger village.</span>
+        </h2>
+
+        <p>
+            SmartVillage is a digital platform created to make
+            important information easier to access for rural
+            communities.
+        </p>
+
+        <p>
+            From government schemes and healthcare awareness to
+            agriculture, education and employment, the platform
+            brings essential resources together in one simple place.
+        </p>
+
+        <a href="#services" class="btn btn-primary">
+            Explore Services →
+        </a>
+
+    </div>
+
+
+    <div class="about-box">
+
+        <div class="about-icon">
+            🌱
+        </div>
+
+        <h3>
+            Digital Growth
+        </h3>
+
+        <p>
+            Technology can help villages access information,
+            opportunities and essential services more easily.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     IMPACT SECTION
+========================= -->
+
+<section class="section impact-section">
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            OUR IMPACT
+        </span>
+
+        <h2>
+            Technology for
+            <span>better rural living.</span>
+        </h2>
+
+        <p>
+            SmartVillage focuses on connecting communities
+            with information that can support everyday life.
+        </p>
+
+    </div>
+
+
+    <div class="impact-grid">
+
+        <div class="impact-card">
+
+            <span>01</span>
+
+            <h3>
+                Better Information
+            </h3>
+
+            <p>
+                Make important information easier
+                to find and understand.
+            </p>
+
+        </div>
+
+
+        <div class="impact-card">
+
+            <span>02</span>
+
+            <h3>
+                Digital Awareness
+            </h3>
+
+            <p>
+                Encourage people to use digital
+                services and learning resources.
+            </p>
+
+        </div>
+
+
+        <div class="impact-card">
+
+            <span>03</span>
+
+            <h3>
+                More Opportunities
+            </h3>
+
+            <p>
+                Connect communities with education,
+                agriculture and employment opportunities.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FINAL CTA
+========================= -->
+
+<section class="final-cta">
+
+    <div>
+
+        <span class="section-tag">
+            START EXPLORING
+        </span>
+
+        <h2>
+            Your village.
+            <span>Your future.</span>
+        </h2>
+
+        <p>
+            Explore SmartVillage services and discover
+            useful information for your community.
+        </p>
+
+    </div>
+
+
+    <a href="#services" class="btn btn-light">
+        Explore Services →
+    </a>
+
+</section>
+
+{% endblock %}
